@@ -1,0 +1,7 @@
+const prompt = require('prompt-sync')();
+let numero = parseFloat(prompt('Ingrese un numero: '));
+console.log(`El numero ingresado es: ${numero}`);
+let duplico = numero * 2;
+let resultado = `El doble de ${numero} es ${duplico}`;
+console.log(resultado);
+

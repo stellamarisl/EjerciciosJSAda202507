@@ -1,0 +1,11 @@
+const define = require(`prompt-sync`)();
+const RANGO_MINIMO = 20;
+const RANGO_MAXIMO = 30;
+
+const numero = Number(define('Ingrese un número: '));
+
+if (numero >= RANGO_MINIMO && numero <= RANGO_MAXIMO) {
+  console.log('El número está dentro del rango.');
+} else {
+  console.log('El número está fuera del rango.');
+}

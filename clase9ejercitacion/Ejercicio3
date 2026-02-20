@@ -1,0 +1,9 @@
+const valores = require('prompt-sync')();
+
+const condicion1 = valores('Ingrese el primer valor booleano (true/false): ') === 'true';
+const condicion2 = valores('Ingrese el segundo valor booleano (true/false): ') === 'true';
+
+console.log(`condicion1 AND condicion2: ${condicion1 && condicion2}`);
+console.log(`condicion1 OR condicion2: ${condicion1 || condicion2}`);
+console.log(`NOT condicion1: ${!condicion1}`);
+console.log(`NOT condicion2: ${!condicion2}`);

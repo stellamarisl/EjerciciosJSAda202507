@@ -1,0 +1,10 @@
+const nombres = require('prompt-sync')();
+
+const miNombre = 'Stella';
+let nombre = nombres('Ingrese su nombre: ');
+
+if (nombre === miNombre) {
+  console.log('¡El nombre ingresado es igual al tuyo!');
+} else {
+  console.log('El nombre ingresado es diferente al tuyo.');
+    }

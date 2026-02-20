@@ -1,0 +1,6 @@
+const pesaje = require('prompt-sync')();
+
+let pesoKg = Number(pesaje('Ingrese su peso en kilogramos: '));
+let pesoLibras = pesoKg * 2.20462;
+
+console.log(`Su peso en libras es: ${pesoLibras.toFixed(2)}`);
